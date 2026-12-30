@@ -15,48 +15,33 @@
   <div class="app-shell">
     <header class="topbar">
       <a class="brand" href="#" aria-label="Popcorn's Hollow home"><span class="brand-mark">✳</span><span>POPCORN'S<span class="brand-light"> HOLLOW</span></span></a>
-      <div class="season"><span class="live-dot"></span> BLUE RIDGE, 1931 <span class="season-divider">/</span> <span id="round-label">DAWN 01 OF 08</span></div>
+      <div class="season"><span class="live-dot"></span> BLUE RIDGE, 1931 <span class="season-divider">/</span> <span id="round-label">DAY 01 · 06:01</span></div>
       <button class="rules-button" id="rules-button"><span>?</span> HOW TO PLAY</button>
     </header>
     <main>
       <section class="intro-row">
-        <div><p class="kicker">A HILL COUNTY WORK &amp; RUNNING SIM</p><h1>Grow it. Cook it.<br><em>Keep out of sight.</em></h1></div>
-        <div class="intro-right"><span class="weather-icon">☾</span><div><b id="time-label">First light</b><small id="time-detail">A long workday · 12 energy</small></div><span class="round-pill" id="round-pill">01 <i>/ 08</i></span></div>
+        <div><p class="kicker">A LIVING HILL COUNTY</p><h1>Mind your still.<br><em>Watch your back.</em></h1></div>
+        <div class="intro-right"><span class="weather-icon">☀</span><div><b id="time-label">Morning in the hollow</b><small id="time-detail">A deputy is somewhere on the county roads.</small></div><span class="round-pill" id="round-pill">01 <i>/ 08</i></span></div>
       </section>
 
-      <section class="dashboard">
-        <div class="map-panel panel">
-          <div class="panel-heading map-heading"><div><span class="section-label">THE COUNTY</span><h2>Popcorn's backroads</h2></div><div class="map-legend"><span><i class="legend-still"></i> Your still</span><span><i class="legend-market"></i> Customer</span><span><i class="legend-law"></i> Law patrol</span></div></div>
-          <div class="map-wrap">
-            <svg id="county-map" viewBox="0 0 780 410" role="img" aria-label="Illustrated county map with selectable work sites and run routes">
-              <defs><pattern id="paper-lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#d4c59b" stroke-width=".35" opacity=".17"/></pattern><filter id="soft"><feGaussianBlur stdDeviation="7"/></filter></defs>
-              <path class="ridge ridge-a" d="M-10 91Q82 25 159 89T308 82T455 94T609 53T797 92V-10H-10Z"/><path class="ridge ridge-b" d="M-10 360Q87 277 174 335T348 316T515 350T798 284V430H-10Z"/>
-              <path class="river" d="M630-8Q553 62 620 116T563 222T591 316T508 420"/><path class="river-highlight" d="M630-8Q553 62 620 116T563 222T591 316T508 420"/>
-              <path class="road road-shadow" d="M91 347Q155 282 235 301T355 245T476 232T583 155T714 102"/><path class="road" d="M91 347Q155 282 235 301T355 245T476 232T583 155T714 102"/>
-              <path class="road road-shadow" d="M235 301Q215 224 270 175T355 117T466 58"/><path class="road" d="M235 301Q215 224 270 175T355 117T466 58"/>
-              <path class="road road-shadow" d="M355 245Q408 310 489 329T643 310"/><path class="road" d="M355 245Q408 310 489 329T643 310"/>
-              <g class="forest" opacity=".55"><path d="M65 144l17-34 17 34h-10l13 19H62l13-19zM117 193l14-28 14 28h-8l11 15h-34l10-15zM690 230l18-35 18 35h-10l12 20h-40l12-20zM441 367l14-28 15 28h-9l10 16h-33l10-16zM305 77l13-27 14 27h-8l10 15h-31l10-15z"/></g>
-              <g class="route-hit" data-route="holler-to-crossroads"><path d="M235 301Q300 276 355 245"/></g><g class="route-hit" data-route="holler-to-church"><path d="M235 301Q210 224 270 175"/></g><g class="route-hit" data-route="holler-to-dry-creek"><path d="M235 301Q155 282 91 347"/></g><g class="route-hit" data-route="holler-to-mill"><path d="M235 301Q310 205 355 117"/></g><g class="route-hit" data-route="holler-to-town"><path d="M235 301Q350 265 476 232T583 155T714 102"/></g><g class="route-hit" data-route="crossroads-to-town"><path d="M355 245Q470 202 583 155T714 102"/></g>
-              <g class="map-pin" data-location="holler" transform="translate(235 301)"><circle class="pin-halo own-halo" r="21"/><circle class="pin-dot own-dot" r="8"/><text class="map-label" y="31">POPCORN'S HOLLOW</text><text class="map-sub" y="43">Farm &amp; still</text></g>
-              <g class="map-pin" data-location="crossroads" transform="translate(355 245)"><circle class="pin-dot" r="6"/><text class="map-label" x="14" y="-8">CROSSROADS</text><text class="map-sub" x="14" y="4">Bessie &amp; Earl · $7</text></g>
-              <g class="map-pin" data-location="church" transform="translate(270 175)"><circle class="pin-dot church-dot" r="6"/><text class="map-label" x="13" y="-9">MT. OLIVE</text><text class="map-sub" x="13" y="3">Rev. Rattlesnake · $10</text></g>
-              <g class="map-pin" data-location="dry-creek" transform="translate(91 347)"><circle class="pin-dot market-dot" r="6"/><text class="map-label" x="13" y="-9">DRY CREEK</text><text class="map-sub" x="13" y="3">Mechanic · $6</text></g>
-              <g class="map-pin" data-location="mill" transform="translate(355 117)"><circle class="pin-dot" r="6"/><text class="map-label" x="14" y="-9">OLD GRIST MILL</text><text class="map-sub" x="14" y="3">Old Man Skeeter · $8</text></g>
-              <g class="map-pin" data-location="town" transform="translate(714 102)"><circle class="pin-dot market-dot" r="7"/><text class="map-label" x="-13" y="-17" text-anchor="end">BLACKWATER</text><text class="map-sub" x="-13" y="-5" text-anchor="end">Town · $12</text></g>
-              <g class="map-pin" data-location="mill-market" transform="translate(466 58)"><circle class="pin-dot market-dot" r="6"/><text class="map-label" x="13" y="-8">NORTH FORK</text><text class="map-sub" x="13" y="4">Grocery · $9</text></g>
-              <g class="patrol" id="patrol" transform="translate(476 232)"><circle r="12"/><text y="4" text-anchor="middle">✦</text><text class="patrol-label" x="0" y="26" text-anchor="middle">LAW</text></g>
-              <text class="map-watermark" x="664" y="362">BLUE RIDGE COUNTY</text><text class="map-compass" x="730" y="344">N</text><path class="compass-arrow" d="M730 350l-5 12h10z"/>
-            </svg>
-            <div class="map-status" id="map-status"><span class="status-dot"></span> <span id="map-message">Choose work or plan a run.</span></div>
-            <div class="route-card" id="route-card"><span class="route-card-kicker">BACKROAD RUN</span><b id="route-name">To the Crossroads</b><span id="route-detail">Short run · $7 a jug</span><button class="small-button" id="select-route">Make this Run ↗</button></div>
+      <section class="game-layout">
+        <div class="world-panel panel">
+          <div class="world-heading"><div><span class="section-label">BLUE RIDGE COUNTY</span><h2>Out where the road bends</h2></div><div class="live-badge"><i></i> LIVE WORLD</div></div>
+          <div class="world-wrap" id="world-wrap">
+            <canvas id="game" aria-label="Top-down county game. Move Popcorn with WASD or arrow keys and press E to interact." tabindex="0"></canvas>
+            <div class="world-banner" id="world-banner">Find your feet, Popcorn. The still's behind the house.</div>
+            <div class="interact-prompt" id="interact-prompt" hidden><kbd>E</kbd><span id="prompt-copy">Talk</span></div>
+            <div class="world-corner"><span id="location-label">POPCORN'S HOLLOW</span><span id="clock-label">06:01 AM</span></div>
+            <div class="touch-controls" aria-label="Movement controls"><button data-move="up" aria-label="Move up">▲</button><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move down">▼</button><button data-move="right" aria-label="Move right">▶</button><button class="touch-interact" id="touch-interact">E</button></div>
           </div>
-          <div class="map-footer"><span><span class="coord">37° 18' N</span> · <span class="coord">81° 06' W</span></span><span>Work before dusk <span class="footer-spark">✳</span></span></div>
+          <div class="world-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> MOVE</span><span><kbd>E</kbd> INTERACT <i>·</i> <kbd>B</kbd> BUILD STILL</span><span class="world-hint">Walk up to people, places, and trouble.</span></div>
+          <div class="event-line"><span class="event-mark">✳</span><span id="event-message" aria-live="polite">Popcorn woke early. Possum's asleep in the mash barrel again.</span></div>
         </div>
 
         <aside class="side-column">
           <section class="player-panel panel">
-            <div class="panel-heading compact"><div><span class="section-label">PLAYING AS</span><h2>Popcorn</h2></div><span class="role-card-icon">♜</span></div>
-            <div class="role-quote">“Corn won't grow itself, and neither will my reputation.”</div>
+            <div class="panel-heading compact"><div><span class="section-label">THAT'S YOU</span><h2>Popcorn</h2></div><span class="role-card-icon">🧢</span></div>
+            <div class="role-quote">“A little corn, a little courage, and a fast pair of feet.”</div>
             <div class="player-stats">
               <div><small>CASH</small><b><span class="dollar">$</span><span id="cash">18</span></b></div>
               <div><small>REPUTATION</small><b><span id="rep">01</span><span class="star">✳</span></b></div>
@@ -64,47 +49,30 @@
             </div>
             <div class="heat-meter"><span id="heat-meter-fill"></span><i></i><i></i><i></i><i></i><i></i></div>
             <div class="resources"><div><span>🌽 Corn</span><b id="corn">5</b></div><div><span>◉ Yeast</span><b id="yeast">2</b></div><div><span>⚒ Copper</span><b id="copper">3</b></div><div><span>♟ Jugs</span><b id="stock">2</b></div></div>
-            <div class="actions-row"><span>WORK ENERGY</span><b><span id="actions">12</span> <i>/ 12</i></b></div>
-            <div class="action-pips"><i class="pip ready"></i><i class="pip ready"></i><i class="pip ready"></i><span id="action-note">Fully rested</span></div>
+            <div class="goal"><span class="section-label">THE BIG DREAM</span><b>Make $125 and 8 friends by day 8.</b><div class="goal-track"><span id="goal-progress"></span></div></div>
           </section>
-
           <section class="crew-panel panel">
-            <div class="crew-head"><span class="section-label">FACES IN THE COUNTY</span><span class="crew-count">08 PEOPLE</span></div>
-            <div class="crew-list" id="crew-list">
-              <div class="crew-item"><span class="crew-avatar sheriff">♜</span><div class="crew-info"><b>Sheriff "Big Ears" Barlow</b><small>Law · Hears everything</small></div><span class="crew-state law-state"><i></i> PATROL</span></div>
-              <div class="crew-item"><span class="crew-avatar deputy">✦</span><div class="crew-info"><b>Deputy Cletus "Coughin'"</b><small>Deputy · Bad at hiding</small></div><span class="crew-state">2 bribes</span></div>
-              <div class="crew-item"><span class="crew-avatar priest">✝</span><div class="crew-info"><b>Rev. Rattlesnake</b><small>Preacher · Rattled by debt</small></div><span class="crew-state">Holy jars</span></div>
-              <div class="crew-item"><span class="crew-avatar stiller">⚒</span><div class="crew-info"><b>Old Man Skeeter</b><small>Miller · Lost two wives</small></div><span class="crew-state">12 corn</span></div>
-              <div class="crew-item"><span class="crew-avatar kid">☄</span><div class="crew-info"><b>Little Deke</b><small>Kid · Sells counterfeit marbles</small></div><span class="crew-state">FAST FEET</span></div>
-              <div class="crew-item"><span class="crew-avatar mechanic">⚙</span><div class="crew-info"><b>Wrench Perkins</b><small>Mechanic · Fixes trucks with baling wire</small></div><span class="crew-state">SCRAP</span></div>
-              <div class="crew-item"><span class="crew-avatar clerk">◉</span><div class="crew-info"><b>Darlene Sue</b><small>Grocery clerk · Yeast behind the flour</small></div><span class="crew-state">YEAST</span></div>
-              <div class="crew-item"><span class="crew-avatar customer">♟</span><div class="crew-info"><b>Bessie Lou, Earl Ray &amp; Miss Tilly Mae</b><small>Customers · Mule knows the way home</small></div><span class="crew-state">REGULARS</span></div>
+            <div class="crew-head"><span class="section-label">FOLKS YOU'LL MEET</span><span class="crew-count">08 PEOPLE</span></div>
+            <div class="crew-list">
+              <div class="crew-item"><span class="crew-avatar sheriff">♜</span><div class="crew-info"><b>Sheriff “Big Ears” Barlow</b><small>Hears a copper penny fall</small></div></div>
+              <div class="crew-item"><span class="crew-avatar deputy">✦</span><div class="crew-info"><b>Deputy Cletus “Coughin'”</b><small>Bad at hiding, good at chasing</small></div></div>
+              <div class="crew-item"><span class="crew-avatar priest">✝</span><div class="crew-info"><b>Rev. Rattlesnake</b><small>Prayer requests &amp; overdue tabs</small></div></div>
+              <div class="crew-item"><span class="crew-avatar stiller">⚒</span><div class="crew-info"><b>Old Man Skeeter</b><small>Third wife left over snoring</small></div></div>
+              <div class="crew-item"><span class="crew-avatar kid">☄</span><div class="crew-info"><b>Little Deke</b><small>Sells counterfeit marbles</small></div></div>
+              <div class="crew-item"><span class="crew-avatar mechanic">⚙</span><div class="crew-info"><b>Wrench Perkins</b><small>Fixes trucks with baling wire</small></div></div>
+              <div class="crew-item"><span class="crew-avatar clerk">◉</span><div class="crew-info"><b>Darlene Sue</b><small>Yeast behind the flour</small></div></div>
+              <div class="crew-item"><span class="crew-avatar customer">♟</span><div class="crew-info"><b>Bessie Lou, Earl &amp; Tilly</b><small>Customers; mule knows the way</small></div></div>
             </div>
           </section>
+          <button class="sleep-button" id="sleep-button"><span>☾</span> Turn in for the night <b>↗</b></button>
         </aside>
       </section>
-
-      <section class="bottom-grid">
-        <div class="moves-panel panel">
-          <div class="moves-heading"><div><span class="section-label">MAKE YOUR MOVE</span><h2>Today's work</h2></div><span class="moves-hint">Energy costs vary</span></div>
-          <div class="move-cards">
-            <button class="move-card" data-action="farm"><span class="move-icon brew-icon">🌽</span><span class="move-copy"><b>Work the corn patch</b><small>Grow 4 ears · 3 energy</small></span><span class="move-cost">3 <i>EN</i><span>↗</span></span></button>
-            <button class="move-card" data-action="shop"><span class="move-icon upgrade-icon">◉</span><span class="move-copy"><b>Grocery run</b><small>Buy yeast · $3</small></span><span class="move-cost">2 <i>EN</i><span>↗</span></span></button>
-            <button class="move-card" data-action="steal"><span class="move-icon bribe-icon">⚒</span><span class="move-copy"><b>Lift copper scraps</b><small>Risky · 4 energy</small></span><span class="move-cost">4 <i>EN</i><span>↗</span></span></button>
-            <button class="move-card" data-action="brew"><span class="move-icon run-icon">♨</span><span class="move-copy"><b>Cook 2 jugs</b><small>4 corn · 1 yeast · 3 energy</small></span><span class="move-cost">3 <i>EN</i><span>↗</span></span></button>
-            <button class="move-card" data-action="build"><span class="move-icon" style="color:#d7b66f">⚒</span><span class="move-copy"><b>Build / improve still</b><small>5 copper · $10</small></span><span class="move-copy"> </span><span class="move-cost">5 <i>EN</i><span>↗</span></span></button>
-            <button class="move-card run-card" data-action="run"><span class="move-icon run-icon">➜</span><span class="move-copy"><b>Make a Run</b><small id="run-copy">Plot a customer on the map</small></span><span class="move-cost">2 <i>EN</i><span>↗</span></span></button>
-          </div>
-        </div>
-        <div class="ledger-panel panel"><div class="ledger-heading"><div><span class="section-label">THE COUNTY LEDGER</span><h2>Word on the road</h2></div><span class="ledger-live"><i></i> LIVE</span></div><div class="feed" id="feed" aria-live="polite"><div class="feed-item"><span class="feed-time">06:01</span><span class="feed-mark gold-mark">✳</span><span><b>Popcorn woke early.</b> The patch needs weeding.</span></div><div class="feed-item"><span class="feed-time">06:12</span><span class="feed-mark red-mark">✦</span><span><b>Deputy Cletus</b> is coughing behind the still.</span></div><div class="feed-item"><span class="feed-time">06:20</span><span class="feed-mark blue-mark">✝</span><span><b>Miss Tilly Mae</b> wants moonshine, not advice.</span></div></div><button class="end-turn" id="end-turn"><span>☀</span> Sleep till tomorrow <b>↗</b></button></div>
-      </section>
-      <footer class="site-footer"><span>POPCORN'S HOLLOW <i>—</i> GROW IT, COOK IT, DO NOT BURY IT</span><span>NO TWO DAYS THE SAME <i>✳</i></span></footer>
+      <footer class="site-footer"><span>POPCORN'S HOLLOW <i>—</i> A LITTLE COUNTY WITH A LOT OF CHARACTER</span><span>WALK AROUND. MIND THE DEPUTY. <i>✳</i></span></footer>
     </main>
   </div>
   <div class="toast" id="toast" role="status"></div>
-
-  <dialog id="rules-dialog"><button class="dialog-close" aria-label="Close">×</button><p class="kicker">THE SHORT VERSION</p><h2>Keep Popcorn in business.<br><em>And out of jail.</em></h2><p>Play eight days as <b>Popcorn</b>. Build your shine operation, grow corn, buy yeast, steal or scrap copper, and Run jugs to funny customers across Blue Ridge County.</p><div class="rule-list"><div><b>01 / GROW &amp; BUY</b><span>Farm gives corn. The grocery sells yeast. Jobs cost energy.</span></div><div><b>02 / COOK</b><span>A batch needs 4 corn and 1 yeast. More stills make more jugs.</span></div><div><b>03 / SCRAP</b><span>Lift copper from cars and junk piles. Busted theft raises heat.</span></div><div><b>04 / WIN</b><span>Reach $125 and 8 reputation in 8 days. Avoid 100° heat.</span></div></div><button class="dialog-play" id="dialog-play">Back to the hollow <span>↗</span></button></dialog>
-  <div class="end-overlay" id="end-overlay" hidden><div class="end-card"><span class="end-emblem">✳</span><p class="kicker" id="end-kicker">THE COUNTY REMEMBERS</p><h2 id="end-title">Popcorn made a name.</h2><p id="end-message"></p><button id="play-again">Run it back ↗</button></div></div>
+  <dialog id="rules-dialog"><button class="dialog-close" aria-label="Close">×</button><p class="kicker">THE SHORT VERSION</p><h2>Use your feet.<br><em>And your head.</em></h2><p>Popcorn's county is a real-time little world. Walk around, talk to the locals, make shine, and get it to customers before the law catches on.</p><div class="rule-list"><div><b>MOVE &amp; MEET</b><span>WASD / arrows to walk. Get close to a person or place and press E.</span></div><div><b>GROW &amp; COOK</b><span>Farm by the corn patch. Brew at your still with 4 corn and 1 yeast.</span></div><div><b>MAKE A LIVING</b><span>Buy yeast from Darlene, lift copper at Dry Creek, build with B, sell jugs to customers.</span></div><div><b>KEEP YOUR HEAD</b><span>The deputy walks the roads. Don't let him catch you carrying a hot load.</span></div><div><b>WIN</b><span>Reach $125 and 8 reputation in 8 days. Heat at 100° ends the run.</span></div></div><button class="dialog-play" id="dialog-play">Back to the county <span>↗</span></button></dialog>
+  <div class="end-overlay" id="end-overlay" hidden><div class="end-card"><span class="end-emblem">✳</span><p class="kicker" id="end-kicker">THE COUNTY REMEMBERS</p><h2 id="end-title">Popcorn made a name.</h2><p id="end-message"></p><button id="play-again">Start over ↗</button></div></div>
   <script src="app.js"></script>
 </body>
 </html>
